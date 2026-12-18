@@ -145,7 +145,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .item .cap b{display:block;font-family:var(--head);font-size:1.1rem}
 .item .cap span{font-size:.88rem;opacity:.85}
 .item .badge{position:absolute;top:.8rem;left:.8rem}
-/* To use real images: set style="background-image:url('images/your-file.jpg')" on an .item */
+/* Real images*/
 
 /* ===== ABOUT ===== */
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
@@ -183,7 +183,7 @@ footer p{max-width:60ch}
   .rv,.hero h1 span,.hero .sub,.hero .cta,.stack{opacity:1;transform:none}
 }
 
-/* ===== Light theme: whites, grays and soft shadows (edit tokens in :root) ===== */
+/* =====  (edit tokens in :root) ===== */
 .btn.primary{background:#111113;color:#fff;box-shadow:var(--shadow-h)}
 .btn.ghost{background:#fff;border-color:var(--line);color:var(--text);box-shadow:var(--shadow)}
 .btn.ghost:hover{background:#F4F4F5}
@@ -218,7 +218,7 @@ header.solid{box-shadow:0 1px 0 var(--line),0 8px 24px -12px rgba(17,17,19,.15)}
 .clinks a:hover,.clinks a:focus-visible{background:#fff;color:var(--text);border-color:var(--a2);transform:translateY(-2px)} /* same purple edge as the gallery tabs */
 footer{border-top:1px solid var(--line)}
 
-/* Wide tile: shows a full 16:9 image without cropping */
+/* Wide tile: showing a full 16:9 image without cropping */
 .item.wide{min-height:0;aspect-ratio:16/9}
 
 /* Contact icon buttons */
@@ -335,7 +335,7 @@ footer{border-top:1px solid var(--line)}
 .skip{position:absolute;left:-999px;top:0;z-index:100;background:#111113;color:#fff;padding:.7rem 1rem;border-radius:0 0 12px 0;text-decoration:none}
 .skip:focus{left:0}
 
-/* FAQ side column: stays in view while the long list scrolls, so wide screens never look empty */
+/* FAQ side column: stays in view while the long list scrolls, so wide screens never looks empty */
 .faqside{align-self:start}
 @media(min-width:861px){.faqside{position:sticky;top:calc(110px + env(safe-area-inset-top,0px))}}
 .askcard{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;box-shadow:var(--shadow)}

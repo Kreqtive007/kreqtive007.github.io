@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-
-# EDIT: replace YOUR-DOMAIN.com
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://kreqtive.com/sitemap.xml
